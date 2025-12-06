@@ -1,0 +1,956 @@
+/* ========== RESET & GLOBAL ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #fffaf7;
+    font-family: 'Cairo', sans-serif;
+    overflow-x: hidden;
+}
+
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+.momo-signature-regular {
+    font-family: "Momo Signature", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+/* ========== TOP BAR ========== */
+.topbar {
+    background-color: #4b2c27;
+    height: 6px;
+}
+
+.topbar-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 50px;
+    background-color: #fffaf7;
+}
+
+.topbar-right a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.topbar-right a:hover {
+    color: #d17b58;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #d17b58;
+}
+
+/* ========== HERO ========== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+    overflow: hidden;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;        /* بدل -1 */
+}
+
+.hero-content {
+    position: relative; /* أضفنا هاي */
+    background-color: rgba(100, 50, 30, 0.8);
+    color: #fff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    max-width: 450px;
+    z-index: 1;        /* هسا بتشتغل لأنه صار position: relative */
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #f8f8f8;
+}
+
+.hero-content button {
+    background-color: #fff;
+    color: #442c1a;
+    border: none;
+    padding: 10px 25px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.hero-content button:hover {
+    background-color: #ffe2c2;
+}
+
+/* ========== FEATURED COLLECTION SECTION ========== */
+
+.collection-hero {
+    padding: 80px 60px 90px;
+    background-color: #fffaf7;
+    text-align: center;
+}
+
+.collection-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-style: italic;
+    color: #332018;
+    margin-bottom: 40px;
+}
+
+/* الشبكة تبع الكروت */
+.collection-grid {
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 35px;
+}
+
+/* كل كرت */
+.collection-card {
+    text-align: left;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* الصورة */
+.collection-img {
+    width: 100%;
+    border-radius: 24px;
+    display: block;
+    margin-bottom: 18px;
+}
+
+/* اسم البوكيه */
+.collection-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+/* السعر الجديد + كلمة SALE */
+.collection-price {
+    margin: 0 0 4px;
+    font-size: 16px;
+}
+
+.new-price {
+    color: #d11c1c;
+    font-weight: 700;
+}
+
+.sale-label {
+    color: #d11c1c;
+    font-weight: 700;
+    margin-left: 4px;
+}
+
+/* السعر القديم */
+.old-price {
+    margin: 0 0 8px;
+    font-size: 15px;
+    color: #6d6d6d;
+    text-decoration: line-through;
+}
+
+/* SAME DAY DELIVERY */
+.delivery-tag {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: #111;
+}
+
+/* زر تحت الكولكشن */
+.collection-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 38px;
+    border-radius: 999px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.collection-cta:hover {
+    background-color: #222;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* ====== موبايل وتابلت ====== */
+@media (max-width: 992px) {
+    .collection-hero {
+        padding: 60px 24px 70px;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .collection-grid {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+    }
+
+    .collection-hero-title {
+        font-size: 32px;
+    }
+}
+
+/* ========== BIRTHDAY HERO IMAGE SECTION ========== */
+
+.birthday-hero {
+    position: relative;
+    width: 100%;           /* فل عرض الشاشة */
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+    background-color: #fffaf7;
+
+    margin-top: 0;      /* مسافة صغيرة تحت الفيديو (splitting) */
+    border-radius: 0;      /* بدون زوايا دائرية */
+    box-shadow: none;      /* بدون ظل ككارد */
+}
+
+
+
+/* صورة الخلفية */
+.birthday-hero-img {
+    position: absolute;
+    inset: 0;                   /* top/right/bottom/left: 0 */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    z-index: 0;
+}
+
+/* البوكس اللي فوق الصورة */
+.birthday-hero-content {
+    position: relative;
+    z-index: 1;
+    background-color: rgba(100, 50, 30, 0.8); /* بني شفاف زي الهيرو الأول */
+    color: #fff;
+    padding: 26px 34px;
+    border-radius: 15px;
+    max-width: 430px;
+    margin-left: 10%;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.birthday-hero-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-transform: lowercase;
+}
+
+.birthday-hero-content p {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+/* زر الهيرو */
+.birthday-hero-btn {
+    background-color: #fff;
+    color: #442c1a;
+    border: none;
+    padding: 10px 25px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.birthday-hero-btn:hover {
+    background-color: #ffe2c2;
+    transform: translateY(-2px);
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+    .birthday-hero {
+        width: 100%;
+        margin: 40px 0 0;
+        border-radius: 0;
+        min-height: 60vh;
+        justify-content: center;
+    }
+
+    .birthday-hero-content {
+        margin-left: 0;
+        margin-inline: 16px;
+        max-width: 100%;
+    }
+}
+
+
+/* ========== FEEDBACK TAB ========== */
+.feedback-tab {
+    position: fixed;
+    right: 0;
+    top: 45%;
+    transform: translateY(-50%);
+    background-color: #f6d9cd;
+    color: #000;
+    text-decoration: none;
+    padding: 25px 6px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    font-weight: 600;
+    font-size: 16px;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+    z-index: 200;
+}
+
+.feedback-tab:hover {
+    background-color: #edc3b2;
+    transform: translateY(-50%) scale(1.08);
+}
+
+/* ========== WINTER SPLIT HERO ========== */
+
+.split-hero {
+    background-color: #2f3f34;      /* الأخضر الداكن */
+    padding: 60px 8%;               /* ارتفاع السكشن جاي من البادينغ + ارتفاع الصورة */
+    color: #fff;
+}
+
+.split-hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
+    column-gap: 40px;
+    align-items: center;
+}
+
+/* النص */
+.split-hero-text {
+    max-width: 520px;
+}
+
+.split-hero-pill {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #fff;
+    color: #2f3f34;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.split-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-style: italic;
+    margin: 0 0 16px;
+}
+
+.split-hero-desc {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0 0 26px;
+}
+
+.split-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 38px;
+    border-radius: 999px;
+    border: none;
+    background-color: #fff;
+    color: #2f3f34;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.split-hero-btn:hover {
+    background-color: #f1e6d9;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* الصورة */
+.split-hero-image-wrap {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: stretch;
+}
+
+.split-hero-image {
+    width: 100%;
+    height: 100%;
+    max-height: 420px;          /* هنا بنتحكم بارتفاع السكشن ككل تقريباً */
+    object-fit: cover;
+    border-radius: 24px;
+    display: block;
+}
+
+
+
+/* ============ Responsive ============ */
+
+@media (max-width: 992px) {
+    .split-hero {
+        padding: 40px 20px;
+    }
+
+    .split-hero-inner {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+    }
+
+    .split-hero-text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .split-hero-btn {
+        margin-inline: auto;
+    }
+
+    .split-hero-image {
+        max-height: 320px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .split-hero {
+        min-height: auto;
+    }
+
+    .split-hero-title {
+        font-size: 34px;
+    }
+
+    .split-hero-text {
+        padding: 24px 18px 32px;
+    }
+}
+
+
+
+
+
+
+/* ========== SHOP BY OCCASION ========== */
+.occasion-section {
+    text-align: center;
+    padding: 60px 80px;
+    background-color: #fffaf7;
+}
+
+.occasion-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-style: italic;
+    color: #332018;
+    margin-bottom: 40px;
+}
+
+.occasion-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.occasion-card {
+    background-color: #f8f3f0;
+    border-radius: 15px;
+    width: 250px;
+    height: 340px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.occasion-card img {
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+}
+
+.occasion-card p {
+    text-transform: lowercase;
+    font-weight: 500;
+    font-size: 17px;
+    margin-top: 10px;
+    color: #000;
+}
+
+.occasion-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+}
+
+/* =========================
+       PROFLOWERS FOOTER
+========================= */
+
+.pro-footer {
+    background-color: #f7efe9;
+    padding: 60px 80px 50px;
+    font-family: 'Cairo', sans-serif;
+    color: #000;
+}
+
+.pro-footer-logo {
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+    font-family: 'Playfair Display', serif;
+}
+
+
+.pro-footer-container {
+    display: grid;
+    grid-template-columns: 1.1fr 1.1fr 1.3fr 1.3fr 1.6fr; /* عمود الإيميل أوسع */
+    column-gap: 60px;
+    row-gap: 30px;
+}
+
+
+/* Normal column */
+.pro-footer-col h4 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.pro-footer-col a {
+    display: block;
+    margin-bottom: 8px;
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.pro-footer-col p {
+    margin: 6px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+.pro-footer-col a:hover {
+    text-decoration: underline;
+}
+
+/* Newsletter box */
+.pro-footer-col.wide {
+    grid-column: span 1;
+}
+
+.subscribe-box {
+    display: flex;
+    margin-bottom: 22px;
+    max-width: 360px;
+}
+
+.subscribe-box input {
+    flex: 1;
+    padding: 11px 12px;
+    border: 1px solid #ccc;
+    border-right: none;
+    font-size: 15px;
+    border-radius: 6px 0 0 6px;
+}
+
+.subscribe-box button {
+    padding: 11px 20px;
+    background: #000;
+    color: #fff;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+}
+
+
+.subscribe-box button:hover {
+    background: #333;
+}
+
+.pro-footer-col p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+/* Social icons */
+.footer-social {
+    margin-top: 18px;
+    display: flex;
+    gap: 18px;
+    font-size: 26px;
+    align-items: center;
+}
+
+
+.footer-social i {
+    cursor: pointer;
+    transition: opacity .2s;
+}
+
+.footer-social i:hover {
+    opacity: 0.6;
+}
+
+/* Mobile responsive */
+@media (max-width: 1000px) {
+    .pro-footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .pro-footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .pro-footer {
+        padding: 50px 20px;
+    }
+}
+
+
+/* ========== PRELOADER ========== */
+:root {
+    --bg-1: #fff5f0;
+    --bg-2: #ffe9e0;
+    --brand: #c2185b;
+    --core: #ffd166;
+}
+
+/* يغطي كامل الشاشة */
+#preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: var(--bg-1);
+    opacity: 1;
+    transition: opacity 1.2s ease; /* خليه 1 – 1.2 ثانية، مش 0.6 ومش 10 */
+}
+
+
+/* خلفية بتدرّج خفيف */
+.preloader-bg {
+    position: absolute;
+    inset: -10%;
+    background: radial-gradient(1200px 800px at 50% 40%, var(--bg-2), transparent 60%),
+    linear-gradient(180deg, var(--bg-1), #fff);
+    animation: bgPulse 4s ease-in-out infinite alternate;
+}
+
+@keyframes bgPulse {
+    0% { transform: scale(1); opacity: .95; }
+    100% { transform: scale(1.04); opacity: 1; }
+}
+
+/* الحاوية الداخلية */
+.preloader-inner {
+    position: relative;
+    text-align: center;
+    padding: 30px;
+    border-radius: 24px;
+    backdrop-filter: blur(6px);
+}
+
+/* شكل الزهرة */
+.flower {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin-inline: auto;
+    transform: scale(.85);
+    animation: bloomIn .9s ease-out forwards;
+    filter: drop-shadow(0 6px 16px rgba(194, 24, 91, .25));
+}
+
+@keyframes bloomIn {
+    0% { transform: scale(.6) rotate(-8deg); opacity: 0; }
+    60% { transform: scale(1.05) rotate(2deg); opacity: 1; }
+    100% { transform: scale(1) rotate(0deg); }
+}
+
+.petal {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 54px;
+    height: 78px;
+    transform-origin: 0% 0%;
+    border-radius: 54px 54px 10px 10px;
+    background: radial-gradient(120% 100% at 50% 20%, #ffd7e8 0%, #ffb3cf 55%, var(--brand) 100%);
+    box-shadow: inset 0 -6px 10px rgba(255, 255, 255, .35);
+    animation: petalBreath 2.6s ease-in-out infinite;
+}
+
+@keyframes petalBreath {
+    0%, 100% { transform: translate(-50%, -50%) rotate(var(--r)) scale(1); }
+    50% { transform: translate(-50%, -50%) rotate(calc(var(--r) + 2deg)) scale(1.03); }
+}
+
+.p1 { --r: 0deg; }
+.p2 { --r: 45deg; }
+.p3 { --r: 90deg; }
+.p4 { --r: 135deg; }
+.p5 { --r: 180deg; }
+.p6 { --r: 225deg; }
+.p7 { --r: 270deg; }
+.p8 { --r: 315deg; }
+
+.core {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 40px;
+    height: 40px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fff8d6 0%, var(--core) 45%, #f8b100 100%);
+    box-shadow: 0 0 0 6px rgba(255, 209, 102, .35),
+    0 8px 18px rgba(0, 0, 0, .08);
+    animation: corePulse 1.8s ease-in-out infinite;
+}
+
+@keyframes corePulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.07); }
+}
+
+.loader-brand {
+    font-family: "Momo Signature", cursive;
+    font-size: 48px;
+    color: var(--brand);
+    margin-top: 18px;
+    letter-spacing: .5px;
+    position: relative;
+    display: inline-block;
+    animation: brandIn .9s .2s ease both;
+    text-shadow: 0 2px 0 #fff, 0 6px 16px rgba(194, 24, 91, .15);
+}
+
+@keyframes brandIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.loader-brand::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,.9) 15%, transparent 30%);
+    transform: skewX(-20deg) translateX(-120%);
+    animation: shine 2.8s 1.1s ease-in-out infinite;
+}
+
+@keyframes shine {
+    0% { transform: skewX(-20deg) translateX(-120%); }
+    60%, 100% { transform: skewX(-20deg) translateX(120%); }
+}
+
+.loader-tag {
+    font-size: 14px;
+    color: #6b4a44;
+    margin-top: 6px;
+    letter-spacing: .4px;
+    opacity: .85;
+    animation: brandIn .9s .35s ease both;
+}
+
+/* عند اكتمال التحميل */
+
+body.loaded #preloader {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ========== SPLIT BANNER ========== */
+.split-banner {
+    width: 100%;
+}
+
+.split-banner__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+.split-banner__col {
+    min-height: 380px;
+    position: relative;
+}
+
+.split-banner__col--primary {
+    background: #f7f7f7;
+}
+
+.split-banner__col--secondary {
+    background: #445346;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.split-banner__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.split-banner__content {
+    text-align: center;
+    padding: 32px 24px;
+    max-width: 560px;
+}
+
+.split-banner__title {
+    margin: 0 0 8px;
+    font-size: clamp(24px, 3.3vw, 40px);
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.split-banner__text {
+    margin: 8px 0 16px;
+    font-size: clamp(14px, 1.6vw, 18px);
+    opacity: 0.95;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    text-decoration: none;
+    transition: transform .2s ease, filter .2s ease, background .2s ease;
+    border: 0;
+    cursor: pointer;
+}
+
+.btn--light {
+    background: #ffffff;
+    color: #222;
+}
+
+.btn--light:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.03);
+}
+
+/* موبايل */
+@media (max-width: 992px) {
+    .split-banner__wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .occasion-section {
+        padding: 40px 20px;
+    }
+
+    .topbar-right {
+        padding: 10px 20px;
+    }
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Product</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Signature&family=Pacifico&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+
+<
+<!-- ======================================================
+                       TOP BAR
+======================================================= -->
+<div class="topbar">
+    <div class="topbar-right">
+        <a href="#"><i class="fa fa-search"></i> Search</a>
+        <a href="#">Help</a>
+        <a href="#">ProPerks</a>
+        <a href="#">Sign In</a>
+        <a href="#" class="cart">🛒</a>
+    </div>
+</div>
+
+
+<!-- ======================================================
+                         LOGO
+======================================================= -->
+<div class="momo-signature-regular">
+    <h1>blossom</h1>
+</div>
+
+
+<!-- ======================================================
+                       NAVIGATION
+======================================================= -->
+<div class="navbar">
+    <a href="#">Thanksgiving</a>
+    <a href="#">Most Popular</a>
+    <a href="#">Birthday</a>
+    <a href="#">Sympathy</a>
+    <a href="#">Occasions</a>
+    <a href="#">Flowers</a>
+    <a href="#">Gifts & Plants</a>
+</div>
+
+<div class="product-container">
+
+    <!-- LEFT: big image + thumbnails -->
+    <div class="left-column">
+        <img id="mainImage" class="main-img" src="assets/img1.png" alt="Main">
+
+        <div class="thumbs">
+            <img src="assets/img1.png" class="thumb" onmouseover="previewImage(this)">
+
+            <img src="assets/img2.png" class="thumb" onmouseover="previewImage(this)">
+            <img src="assets/img3.png" class="thumb" onmouseover="previewImage(this)">
+
+            <img src="assets/img4.png" class="thumb" onmouseover="previewImage(this)">
+
+
+
+
+
+
+
+
+        </div>
+    </div>
+
+    <!-- RIGHT: content -->
+    <div class="right-column">
+
+        <h1 class="product-title">Boeket Juniper - kies je formaat</h1>
+
+
+        <!-- SIZE SELECT -->
+        <div class="sizes">
+            <div class="size-box" onclick="selectSize(this)">
+
+
+                <p class="size-name">small</p>
+                <p class="price">24,95</p>
+            </div>
+
+            <div class="size-box active-size" onclick="selectSize(this)">
+
+                <p class="size-name">Middel</p>
+                <p class="price">29,95</p>
+            </div>
+
+            <div class="size-box" onclick="selectSize(this)">
+
+                <p class="size-name">larg</p>
+                <p class="price">35,95</p>
+            </div>
+        </div>
+
+        <!-- CHECKBOXES -->
+        <div class="extras">
+            <label><input type="checkbox"> Glazen vaas — 7,95</label>
+            <label><input type="checkbox"> Kaartje toevoegen — 1,50</label>
+        </div>
+
+        <!-- FORM -->
+        <div class="form-area">
+            <label>Sending To</label>
+            <input type="text" id="zip" placeholder="Delivery Zip Code">
+            <label>note </label>
+            <input type="text" id="massege" placeholder="from heart">
+            <label>Delivery Date</label>
+            <input type="date" id="date">
+        </div>
+
+        <button class="add-cart-btn">order now </button>
+
+    </div>
+
+</div>
+
+<!-- ======================================================
+                           FOOTER
+======================================================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-column about">
+            <h3>About Flowershop</h3>
+            <p>
+                At Flowershop we believe that beauty can bring happiness.
+                We aim to share joy and positivity through every bouquet.
+            </p>
+
+            <a href="#">Read more about us</a>
+
+            <h4>Get in Touch</h4>
+            <p>Contact Customer Service</p>
+            <p><a href="mailto:flowers@flowershop.com">flowers@flowershop.com</a></p>
+            <p>+970 599 123 456</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-column">
+            <h3>Information & Help</h3>
+            <ul>
+                <li><a href="#">Customer Service</a></li>
+                <li><a href="#">Delivery</a></li>
+                <li><a href="#">Freshness Guarantee</a></li>
+                <li><a href="#">Refer a Friend</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Returns Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-column">
+            <h3>About Us</h3>
+            <ul>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Why Choose Us?</a></li>
+                <li><a href="#">Sustainability</a></li>
+                <li><a href="#">Flower Care Tips</a></li>
+                <li><a href="#">Affiliate Program</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-column">
+            <h3>Our Collections</h3>
+            <ul>
+                <li><a href="#">Birthday Flowers</a></li>
+                <li><a href="#">Anniversary</a></li>
+                <li><a href="#">Get Well Soon</a></li>
+                <li><a href="#">Mother’s Day</a></li>
+                <li><a href="#">Valentine’s Day</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <p>© 2025 Flowershop. All rights reserved.</p>
+</footer>
+
+<script src="product.js"></script>
+
+</body>
+</html>

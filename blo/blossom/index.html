@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flower Shop</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Signature&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================== PRELOADER ================== -->
+<div id="preloader" aria-hidden="true">
+    <div class="preloader-bg"></div>
+
+    <div class="preloader-inner">
+        <div class="flower" role="img" aria-label="blooming flower loader">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="petal p6"></span>
+            <span class="petal p7"></span>
+            <span class="petal p8"></span>
+            <span class="core"></span>
+        </div>
+
+        <h1 class="loader-brand">blossom</h1>
+        <p class="loader-tag">bringing joy in every bouquet</p>
+    </div>
+</div>
+
+
+<!-- ================== TOP BAR ================== -->
+<div class="topbar"></div>
+
+<div class="topbar-right">
+    <a href="#"><i class="fa fa-search"></i> Search</a>
+    <a href="#">Help</a>
+    <a href="#">ProPerks</a>
+    <a href="#">Sign In</a>
+    <a href="#" class="cart">🛒</a>
+</div>
+
+
+<!-- ================== LOGO ================== -->
+<div class="momo-signature-regular">
+    <h1>blossom</h1>
+</div>
+
+
+<!-- ================== NAVBAR ================== -->
+<div class="navbar">
+    <a href="#">Thanksgiving</a>
+    <a href="#">Most Popular</a>
+    <a href="#">Birthday</a>
+    <a href="#">Sympathy</a>
+    <a href="#">Occasions</a>
+    <a href="#">Flowers</a>
+    <a href="#">Gifts & Plants</a>
+</div>
+
+
+<!-- ================== HERO SECTION ================== -->
+<section class="hero">
+
+    <video autoplay muted loop playsinline class="background-video">
+        <source src="assets/flowers.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-content">
+        <h2>our most popular bouquets</h2>
+        <p>They're the best sellers for a reason, send a beautiful bouquet today.</p>
+        <button id="shopButton">SHOP BEST SELLERS</button>
+    </div>
+
+</section>
+
+<a href="#" class="feedback-tab">Feedback</a>
+
+<!-- ================== FEATURED COLLECTION ================== -->
+<section class="collection-hero">
+
+    <h2 class="collection-hero-title">featured collection</h2>
+
+    <div class="collection-grid">
+
+        <!-- Card 1 -->
+        <article class="collection-card">
+            <img src="assets/card1.webp" alt="Make It Merry Tree" class="collection-img">
+            <h3 class="collection-name">Rosy Morning Bouquet</h3>
+            <p class="collection-price">
+                <span class="new-price">$45 – $63</span>
+                <span class="sale-label">SALE</span>
+            </p>
+            <p class="old-price">$50 – $70</p>
+            <p class="delivery-tag">SAME DAY DELIVERY</p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="collection-card">
+            <img src="assets/card2.webp" alt="Woodland Wonder Bouquet" class="collection-img">
+            <h3 class="collection-name">Woodland Wonder Bouquet</h3>
+            <p class="collection-price">
+                <span class="new-price">$49 – $72</span>
+                <span class="sale-label">SALE</span>
+            </p>
+            <p class="old-price">$55 – $80</p>
+            <p class="delivery-tag">SAME DAY DELIVERY</p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="collection-card">
+            <img src="assets/card3.webp" alt="Gingerbread Bakery Bouquet" class="collection-img">
+            <h3 class="collection-name">Blossom Studio Vase</h3>
+            <p class="collection-price">
+                <span class="new-price">$58 – $76.50</span>
+                <span class="sale-label">SALE</span>
+            </p>
+            <p class="old-price">$65 – $85</p>
+            <p class="delivery-tag">SAME DAY DELIVERY</p>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="collection-card">
+            <img src="assets/card4.webp" alt="Happiest Holidays Poinsettia" class="collection-img">
+            <h3 class="collection-name">Happiest Day Arrangement</h3>
+            <p class="collection-price">
+                <span class="new-price">$45 – $58.50</span>
+                <span class="sale-label">SALE</span>
+            </p>
+            <p class="old-price">$50 – $65</p>
+            <p class="delivery-tag">SAME DAY DELIVERY</p>
+        </article>
+
+    </div>
+
+    <button class="collection-cta">SHOP BOUQUETS</button>
+
+</section>
+
+
+<!-- ================== BIRTHDAY HERO ================== -->
+<section class="birthday-hero">
+
+    <!-- صورة الخلفية -->
+    <img
+            class="birthday-hero-img"
+            src="https://images.ctfassets.net/ztm44xofsurz/1FoYKfTjfpBO30arPFTKYu/674d45822b95d6406d077349a457b39b/1111_PF_Winter25-26-Site_Birthday_Hero.jpg?w=1920&fm=webp&q=70"
+            alt="birthday flowers"
+    >
+
+    <!-- البوكس اللي فوق الصورة -->
+    <div class="birthday-hero-content">
+        <h2>birthday bouquets</h2>
+        <p>Make their day brighter with fresh birthday blooms and joyful colors.</p>
+        <button class="birthday-hero-btn">SHOP BIRTHDAY</button>
+    </div>
+
+</section>
+
+<!-- =======================
+      SPLIT HERO (MERRY BLOOMS)
+======================= -->
+<section class="split-hero">
+    <div class="split-hero-inner">
+
+        <!-- النص -->
+        <div class="split-hero-text">
+            <span class="split-hero-pill">NEW SEASON</span>
+            <h2 class="split-hero-title">winter blossom collection</h2>
+            <p class="split-hero-desc">
+                Fresh pastel blooms, soft textures, and airy arrangements
+                designed to celebrate every sunny day.
+            </p>
+            <button class="split-hero-btn">SHOP WINTER</button>
+        </div>
+
+        <!-- الصورة -->
+        <div class="split-hero-image-wrap">
+            <img src="assets/winter.jpg" alt="winter bouquet" class="split-hero-image">
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================== SHOP BY OCCASION ================== -->
+<section class="occasion-section">
+    <h2 class="occasion-title">shop by occasion</h2>
+
+    <div class="occasion-grid">
+        <div class="occasion-card">
+            <img src="assets/birthday.png" alt="Birthday Flowers">
+            <p>birthday</p>
+        </div>
+
+        <div class="occasion-card">
+            <img src="assets/sympathy.png" alt="Sympathy Flowers">
+            <p>sympathy</p>
+        </div>
+
+        <div class="occasion-card">
+            <img src="assets/getwell.png" alt="Get Well Flowers">
+            <p>get well</p>
+        </div>
+
+        <div class="occasion-card">
+            <img src="assets/anniversary.png" alt="Anniversary Flowers">
+            <p>anniversary</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================== SPLIT BANNER ================== -->
+<section class="split-banner fg-dark">
+    <div class="split-banner__wrapper">
+
+        <!-- Left Image -->
+        <div class="split-banner__col split-banner__col--primary">
+            <img class="split-banner__img" src="assets/about-flowers.jpg" alt="merry blooms">
+        </div>
+
+        <!-- Right Text -->
+        <div class="split-banner__col split-banner__col--secondary">
+            <div class="split-banner__content">
+                <h2 class="split-banner__title">PETAL AND STORY</h2>
+                <p class="split-banner__text">
+                    since 1999
+                </p>
+                <a href="#" class="btn btn--light">SHOP CHRISTMAS</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<footer class="pro-footer">
+
+    <!-- Logo -->
+    <div class="pro-footer-logo">proflowers</div>
+
+    <div class="pro-footer-container">
+
+        <!-- 1) Help -->
+        <div class="pro-footer-col">
+            <h4>Help</h4>
+            <a href="#">Customer Service</a>
+            <a href="#">Sitemap</a>
+        </div>
+
+        <!-- 2) Account -->
+        <div class="pro-footer-col">
+            <h4>Account</h4>
+            <a href="#">Manage Your Account</a>
+            <a href="#">Track Your Order</a>
+            <a href="#">Order History</a>
+            <a href="#">Reminder Service</a>
+            <a href="#">ProPerks</a>
+        </div>
+
+        <!-- 3) Shop Now -->
+        <div class="pro-footer-col">
+            <h4>Flower Delivery</h4>
+            <a href="#">Send Flowers</a>
+            <a href="#">Mixed Flower Bouquets</a>
+            <a href="#">Same Day Flower Delivery</a>
+            <a href="#">Roses & Rose Bouquets</a>
+            <a href="#">Canada Delivery</a>
+            <a href="#">International Delivery</a>
+        </div>
+
+        <!-- 4) Occasions -->
+        <div class="pro-footer-col">
+            <h4>Shop by Occasion</h4>
+            <a href="#">Birthday Delivery</a>
+            <a href="#">Sympathy Flowers</a>
+            <a href="#">Sympathy Plants</a>
+            <a href="#">Just Because</a>
+            <a href="#">Anniversary</a>
+            <a href="#">Congratulations</a>
+            <a href="#">Get Well</a>
+        </div>
+
+        <!-- 5) Newsletter + Contact -->
+        <div class="pro-footer-col wide">
+            <h4>Freshen Up Your Inbox</h4>
+
+            <div class="subscribe-box">
+                <input type="email" placeholder="Enter your email">
+                <button>Sign Up</button>
+            </div>
+
+            <h4>Contact</h4>
+            <p>We are here for you 24 hours a day</p>
+            <p>Track Your Order <br> 1.800.580.2913</p>
+            <p>ADA Help</p>
+
+            <div class="footer-social">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-tiktok"></i>
+            </div>
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- ================== JS ================== -->
+<script src="script.js"></script>
+
+</body>
+</html>
